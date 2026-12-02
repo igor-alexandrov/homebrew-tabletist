@@ -1,8 +1,8 @@
 class Tabletist < Formula
-  desc "Native database client for PostgreSQL, MySQL, SQLite and BigQuery"
+  desc "Native database client for PostgreSQL, MySQL, SQLite, BigQuery and data files"
   homepage "https://igor.works/tabletist/"
-  url "https://github.com/igor-alexandrov/tabletist/releases/download/v0.8.0/tabletist-v0.8.0-source.tar.gz"
-  sha256 "1550bbc8b39d41eae7be35729957e86931e3370ffcf3ec8a2f4f243674e2ede3"
+  url "https://github.com/igor-alexandrov/tabletist/releases/download/v0.9.0/tabletist-v0.9.0-source.tar.gz"
+  sha256 "dbb8c6968a2e0d5f502666d2f77684068222afa3c130d6112aef282c6b8b2cfb"
   license "MIT"
   head "https://github.com/igor-alexandrov/tabletist.git", branch: "main"
 
@@ -31,7 +31,7 @@ class Tabletist < Formula
     <<~EOS
       This formula builds the tabletist program from source. On macOS, the
       cask installs Tabletist.app instead, signed and notarized:
-        brew install --cask igor-alexandrov/tabletist/tabletist
+        brew install --cask tabletist
     EOS
   end
 
